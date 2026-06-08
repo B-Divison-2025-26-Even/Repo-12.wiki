@@ -1,5 +1,6 @@
 
-<img width="556" height="608" alt="WhatsApp Image 2026-06-08 at 20 42 51" src="https://github.com/user-attachments/assets/13652499-3c29-41eb-9fd8-ed513853025a" />
+<img width="1408" height="768" alt="WhatsApp Image 2026-06-08 at 22 12 45" src="https://github.com/user-attachments/assets/f67cbc9e-7da5-4126-a0b9-bfb04c01fe0d" />
+
 
  grand total : 339.69 MJ
 
